@@ -1,4 +1,4 @@
-# CodeLab — Real-Time Collaborative IDE
+# CodeLabs — Real-Time Collaborative IDE
 
 > **Code Together. Ship Faster. Build Smarter.**
 
