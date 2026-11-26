@@ -1,5 +1,16 @@
 # CodeLabs — Real-Time Collaborative IDE
 
+## Architecture
+
+```mermaid
+flowchart LR
+  U[Collaborators] --> F[IDE frontend]
+  F <--> C[Real-time collaboration service]
+  F --> A[AI coding assistant]
+  F --> E[Code execution engine]
+  C --> S[Shared workspace state]
+```
+
 > **Code Together. Ship Faster. Build Smarter.**
 
 Codelab is a browser-based collaborative coding environment where teams can write, run, and debug code together in real time — powered by an embedded Google Gemini AI assistant that already knows your code.
