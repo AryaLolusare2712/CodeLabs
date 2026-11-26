@@ -1,5 +1,9 @@
 # CodeLabs — Real-Time Collaborative IDE
 
+## Project contribution
+
+Brings collaborative editing, assisted coding, and execution workflows into one environment for faster shared programming sessions.
+
 ## Architecture
 
 ```mermaid
