@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # CodeLabs — Real-Time Collaborative IDE
 
 ## Project contribution
@@ -231,3 +227,7 @@ codesync/
 ---
 
 <p align="center">Built with ❤️ at a hackathon</p>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
